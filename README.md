@@ -64,17 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Green Life Farms is a premium produce supplier based in Indio, California, specializing in high-quality fruits and vegetables for wholesale and retail markets. The company focuses on sustainable farming practices, advanced irrigation technology, and rigorous quality control to ensure fresh, nutritious produce reaches customers. With a commitment to environmental stewardship and community engagement, Green Life Farms supports local agriculture and offers a diverse product range, including organic options, to meet the growing demand for healthy food.
+Green Life Farms is a premium produce supplier based in Indio, CA, dedicated to safety, sustainability, and quality. They grow and export over 20 varieties of fresh fruits, vegetables, herbs, and seasonal produce, employing drip‑irrigation to conserve water and stringent food‑safety standards. Their mission emphasizes environmentally conscious farming, international distribution, and delivering high‑quality, safe produce to consumers worldwide.
 
-**Areas:** Produce · Export · Food Safety · Sustainable Farming
+**Areas:** Company · Agriculture · Produce · Sustainability · Food Safety · Export
 
 ## Green Life Farms on APIs.io
 
 Everything profiled for Green Life Farms is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/green-life-farms/](https://apis.io/providers/green-life-farms/)** — or go straight to one of the APIs or properties below.
-
-### APIs (1)
-
-- [Green Life Farms API](https://apis.io/apis/green-life-farms/green-life-farms-api/) — API for Green Life Farms (no public documentation found).
 
 ### Published properties
 
